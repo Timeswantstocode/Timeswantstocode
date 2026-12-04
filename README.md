@@ -1,54 +1,24 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-v2.svg">
+  <img alt="Times_ — streaming systems, live data, real storefronts" src="assets/hero-light-v2.svg" width="100%">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F7DF1E&height=100&section=header" width="100%"/>
+## Selected work
 
-# Hi 👋, I'm Times
+| Project | What it does | Link |
+| :--- | :--- | :--- |
+| **[GoldView](https://github.com/Timeswantstocode/GoldView)**<br><sub>React · Chart.js · Python</sub> | Live gold and silver rates for Nepal. Price history, jewellery calculator, push alerts, installable PWA. | [Live](https://www.goldview.tech) |
+| **FAM Zone**<br><sub>Next.js · Supabase</sub> | Live sport, film and anime in one product. | Private |
+| **Baroli**<br><sub>Next.js · Postgres</sub> | A made-to-order menswear storefront. | Private |
+| **[opencode dashboard](https://github.com/Timeswantstocode/opencode-usage-dashboard)**<br><sub>Next.js · SQLite · MIT</sub> | Your own OpenCode tokens, sessions and cost, read from local SQLite. Seven views, zero telemetry. | [Repo](https://github.com/Timeswantstocode/opencode-usage-dashboard) |
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=0&color=F7DF1E&width=600&center=true&lines=Loading..........;Syncing............" alt="Typing SVG" />
+## A closer look
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Timeswantstocode&label=Profile%20views&color=F7DF1E&style=flat-square" alt="Timeswantstocode" />
-</p>
+![OpenCode usage dashboard: tokens, cost and sessions from local SQLite](assets/dashboard-overview.png)
 
-<br>
+<sub><b>opencode-usage-dashboard</b> — local-first analytics, 243M tokens read from my own SQLite. No account, no telemetry.</sub>
 
-<div align="left">
+## Stack
 
-### 🏗️ Architecture Logs
-
-- 🔭 I'm currently working on **Nothing Actually**
-- 🌱 I'm currently learning **How to sail the seas**
-- ⚡ Fun fact **Manual Coding is dead**
-
-</div>
-
-<br>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,tailwind,py&theme=dark" />
-  </a>
-</p>
-
-<br>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=Timeswantstocode&show_icons=true&locale=en&layout=compact&theme=vision-friendly-dark&text_color=F7DF1E&icon_color=F7DF1E&title_color=F7DF1E" alt="Timeswantstocode" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Timeswantstocode&show_icons=true&locale=en&theme=vision-friendly-dark&text_color=F7DF1E&icon_color=F7DF1E&title_color=F7DF1E" alt="Timeswantstocode" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Timeswantstocode&theme=vision-friendly-dark&fire=F7DF1E&ring=F7DF1E&stroke=F7DF1E&currStreakLabel=F7DF1E" alt="Timeswantstocode" />
-</p>
-
-<br>
-
-<p align="center">
-<a href="https://github.com/Timeswantstocode" target="blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Timeswantstocode" height="40" width="40" />
-</a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F7DF1E&height=100&section=footer" width="100%"/>
-
-</div>
+`TypeScript` `JavaScript` `Python` `React` `Next.js` `Tailwind` `Node` `Express` `FastAPI` `Postgres` `Drizzle` `Redis` `SQLite` `GitHub Actions`
